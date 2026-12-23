@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+android {
+    namespace 'com.pro.radio'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.pro.radio'
+        minSdk 29 // Android 10+: Opus MediaCodec + foreground-service types
+        targetSdk 34
+        versionCode 1
+        versionName '0.1-trial'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = '17' }
+}
+// Zero external dependencies on purpose: UDP + Opus (MediaCodec) + org.json are
+// all in Android itself. Tiny APK, nothing heavy to download on weak networks.
+dependencies {}
