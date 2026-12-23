@@ -1,0 +1,25 @@
+{
+ "_comment": "TRIAL DATA ONLY - fake numbers. Ahmed replaces with real pre-registered numbers. role: admin (Ahmed: all channels + creates private teams), supervisor (incl. supervisors channel), worker (general+project). Anyone may open 1-to-1 private with anyone.",
+ "workers": [
+  {
+   "name": "أحمد",
+   "phone": "01000000001",
+   "role": "admin"
+  },
+  {
+   "name": "محمود",
+   "phone": "01000000002",
+   "role": "worker"
+  },
+  {
+   "name": "سامي",
+   "phone": "01000000003",
+   "role": "supervisor"
+  },
+  {
+   "name": "حسن",
+   "phone": "01000000004",
+   "role": "worker"
+  }
+ ]
+}
