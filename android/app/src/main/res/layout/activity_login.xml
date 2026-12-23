@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#171B20" android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="36dp" android:gravity="center"
+        android:text="PRO لاسلكي" android:textColor="#FFB03A"
+        android:textSize="32sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center"
+        android:text="ادخل برقم موبايلك والكود اللي هيوصلك"
+        android:textColor="#CFD6DE" android:textSize="15sp" />
+    <EditText android:id="@+id/inputServer" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="36dp"
+        android:hint="عنوان السيرفر (تجربة)" android:inputType="textUri"
+        android:textColor="#FFFFFF" android:textColorHint="#8A94A0" />
+    <EditText android:id="@+id/inputPhone" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="14dp"
+        android:hint="رقم الموبايل" android:inputType="phone"
+        android:textColor="#FFFFFF" android:textColorHint="#8A94A0" />
+    <Button android:id="@+id/btnRequestCode" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="14dp"
+        android:background="@drawable/btn_channel"
+        android:text="ابعت الكود" android:textColor="#FFFFFF"
+        android:textSize="17sp" android:textStyle="bold" />
+    <EditText android:id="@+id/inputCode" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="14dp"
+        android:hint="الكود" android:inputType="number"
+        android:textColor="#FFFFFF" android:textColorHint="#8A94A0" />
+    <Button android:id="@+id/btnLogin" android:layout_width="match_parent"
+        android:layout_height="64dp" android:layout_marginTop="14dp"
+        android:background="@drawable/btn_ptt"
+        android:text="دخول" android:textColor="#241503"
+        android:textSize="20sp" android:textStyle="bold" />
+    <TextView android:id="@+id/loginStatus" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:gravity="center" android:textColor="#FFB03A" android:textSize="15sp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:gravity="center"
+        android:text="الدخول للأرقام المسجلة عند الإدارة بس، وبيتحفظ على الموبايل"
+        android:textColor="#8A94A0" android:textSize="12sp" />
+</LinearLayout>
