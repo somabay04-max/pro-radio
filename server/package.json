@@ -1,0 +1,19 @@
+{
+  "name": "pro-radio-server",
+  "version": "1.0.0",
+  "description": "PRO لاسلكي trial UDP relay (live-only PTT, weak-network first)",
+  "main": "server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/simulate.js && node test/radio-fx.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "opusscript": "^0.1.1"
+  }
+}
