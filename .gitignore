@@ -1,0 +1,5 @@
+node_modules/
+server/teams.json
+*.apk
+.gradle/
+build/
